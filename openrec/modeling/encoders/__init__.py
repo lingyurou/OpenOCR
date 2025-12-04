@@ -25,6 +25,11 @@ name_to_module = {
     'AutoSTREncoder': '.autostr_encoder',
     'NRTREncoder': '.nrtr_encoder',
     'RepSVTREncoder': '.repvit',
+    'SVTRv2LNConvTwo33JM': '.svtrv2_lnconv_two33_jm',
+    'SVTRv2LNConvTwo33SD': '.svtrv2_lnconv_two33_sd',
+    'SVTRv2LNConvTwo33MoE': '.svtrv2_lnconv_two33_moe',
+    'SVTRv2LNConvTwo33JMSD': '.svtrv2_lnconv_two33_jmsd',
+    'SVTRv2LNConvTwo33JMSDMoE': '.svtrv2_lnconv_two33_jmsdmoe',
 }
 
 
